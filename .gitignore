@@ -1,0 +1,15 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Vv]isual[Ss]tudio[Cc]ode/
+.vs/
+.vsconfig
+*.csproj
+*.sln
+*.swp
+*.DS_Store
+Logs/
+UserSettings/
+.DS_Store
